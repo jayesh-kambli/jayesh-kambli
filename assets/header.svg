@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Jayesh Kambli: data science, generative AI and machine learning">
+  <clipPath id="c"><rect width="1200" height="240" rx="14"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="240" fill="#14452f"/>
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+      <text x="56" y="122" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#fff">Jayesh Kambli</text>
+      <text x="58" y="174" font-size="28" fill="#cfe3d6">Data science, generative AI and machine learning</text>
+    </g>
+    <g transform="translate(1040 120) rotate(18)">
+      <circle r="150" fill="#b8202b"/>
+      <g fill="none" stroke="#fff">
+        <path d="M-22-149Q22 0-22 149M22-149Q66 0 22 149" stroke-width="3"/>
+        <path d="M-38-149Q6 0-38 149M38-149Q82 0 38 149" stroke-width="9" stroke-dasharray="3 11"/>
+      </g>
+    </g>
+  </g>
+</svg>
